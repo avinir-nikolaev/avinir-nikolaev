@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 244" width="1000" height="244">
+<rect width="1000" height="244" fill="#0a111f" rx="16"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="48" y="63" font-size="17" font-weight="bold" letter-spacing="4" fill="#53e7cc">UNITY GAME DEVELOPER</text>
+<text x="45" y="137" font-weight="bold" font-size="65" letter-spacing="-2" fill="#f4f7ff">Avinir Nikolaev</text>
+<text x="48" y="188" font-size="22" fill="#b3c6dc">C#   /   Gameplay systems   /   Mobile performance</text>
+</g>
+<rect x="754" y="24" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M772 39l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="794" y="24" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M812 32l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="834" y="24" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M852 39l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="874" y="24" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M892 32l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="914" y="24" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M932 39l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="754" y="64" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M772 72l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="794" y="64" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M812 72l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="834" y="64" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M852 79l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="874" y="64" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M892 72l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="914" y="64" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M932 72l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="754" y="104" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M772 119l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="794" y="104" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M812 112l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="834" y="104" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M852 112l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="874" y="104" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M892 112l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="914" y="104" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M932 119l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="754" y="144" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M772 159l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="794" y="144" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M812 152l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="834" y="144" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M852 152l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="874" y="144" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M892 152l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="914" y="144" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M932 159l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="754" y="184" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M772 199l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="794" y="184" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M812 199l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="834" y="184" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M852 192l10 10 -10 10 -10 -10Z" fill="#ffad55"/>
+<rect x="874" y="184" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M892 199l3 3 -3 3 -3 -3Z" fill="#607896"/>
+<rect x="914" y="184" width="36" height="36" rx="4" fill="#1a2b43"/><path d="M932 199l3 3 -3 3 -3 -3Z" fill="#607896"/>
+</svg>
