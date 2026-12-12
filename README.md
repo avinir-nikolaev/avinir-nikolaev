@@ -7,7 +7,19 @@ I build gameplay systems for mobile and PC games. My work includes offline progr
 
 [Portfolio](https://avinir-nikolaev-unity.devotedfluke8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/avinir-nikolaev-4804b1261/) · **Open to remote work**
 
-## Orchard Drift · Unity 3D
+## Tidebound · two-player harbour
+
+**[Download for Windows](https://github.com/avinir-nikolaev/orchard-drift/releases/tag/tidebound-v1.0.0)** · [Gameplay and source](https://github.com/avinir-nikolaev/orchard-drift/tree/main/Tidebound) · [Raw timings](https://github.com/avinir-nikolaev/orchard-drift/blob/main/Tidebound/comparison.csv)
+
+Two skiffs share a warehouse and race the tide to fill orders. The host owns scoring and cargo. Players can share a keyboard or connect over TCP on a trusted LAN. Unity Addressables loads two trade routes.
+
+For a school of 2,048 fish, I compared an all-pairs search with a spatial grid in Unity Entities. Both produced the same neighbour counts across 2,867,200 checks.
+
+[![Median ECS update time dropped from 21.566 ms to 0.437 ms. Peak allocated memory stayed near 268 MiB.](https://raw.githubusercontent.com/avinir-nikolaev/orchard-drift/main/Tidebound/results.svg)](https://github.com/avinir-nikolaev/orchard-drift/tree/main/Tidebound#before-and-after)
+
+The speedup applies to the ECS update. The [six-run breakdown](https://github.com/avinir-nikolaev/orchard-drift/blob/main/Tidebound/runs.md) includes rendering and memory measurements.
+
+## Orchard Drift · single-player WebGL
 
 [![Orchard Drift · time-lapse recorded in Unity](https://raw.githubusercontent.com/avinir-nikolaev/orchard-drift/main/Docs~/growth.gif)](https://avinir-nikolaev.github.io/orchard-drift/)
 
