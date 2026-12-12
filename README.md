@@ -7,6 +7,23 @@ I build gameplay systems for mobile and PC games. My work includes offline progr
 
 [Portfolio](https://avinir-nikolaev-unity.devotedfluke8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/avinir-nikolaev-4804b1261/) · **Open to remote work**
 
+## Orchard Drift · Unity 3D
+
+[![Orchard Drift · time-lapse recorded in Unity](https://raw.githubusercontent.com/avinir-nikolaev/orchard-drift/main/Docs~/growth.gif)](https://avinir-nikolaev.github.io/orchard-drift/)
+
+**[Play the island demo](https://avinir-nikolaev.github.io/orchard-drift/)** · [Source and architecture](https://github.com/avinir-nikolaev/orchard-drift) · [Performance report](https://github.com/avinir-nikolaev/orchard-drift/tree/main/Bench)
+
+Pick apples, leave and come back to a new harvest. Injecting the clock and save store lets the same C# model drive the playable scene, this accelerated preview and the offline progression tests.
+
+<details>
+<summary>Windows render benchmark · frame times and memory</summary>
+
+![900 measured frames at each resolution on an RTX 3060](https://raw.githubusercontent.com/avinir-nikolaev/orchard-drift/main/Bench/results.svg)
+
+The camera renders into a texture with synchronous GPU readback. These numbers describe offscreen throughput on Windows. Browser performance depends on the device and display.
+
+</details>
+
 <a href="https://avinir-nikolaev.github.io/lumen-relay/">
 <picture>
   <source media="(max-width: 650px)" srcset="Docs~/relay-mobile.svg">
