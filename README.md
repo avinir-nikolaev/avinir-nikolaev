@@ -7,14 +7,14 @@ I build gameplay systems for mobile and PC games. My work includes offline progr
 
 [Portfolio](https://avinir-nikolaev-unity.devotedfluke8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/avinir-nikolaev-4804b1261/) · **Open to remote work**
 
-<a href="https://megaaivantrack-commits.github.io/lumen-relay/">
+<a href="https://avinir-nikolaev.github.io/lumen-relay/">
 <picture>
   <source media="(max-width: 650px)" srcset="Docs~/relay-mobile.svg">
   <img src="Docs~/relay.svg" width="100%" alt="Play Lumen Relay in your browser">
 </picture>
 </a>
 
-**[Play Lumen Relay](https://megaaivantrack-commits.github.io/lumen-relay/)** · [Unity project](https://github.com/megaaivantrack-commits/lumen-relay) · [Board logic](https://github.com/megaaivantrack-commits/lumen-relay/blob/main/Assets/Board.cs)
+**[Play Lumen Relay](https://avinir-nikolaev.github.io/lumen-relay/)** · [Unity project](https://github.com/avinir-nikolaev/lumen-relay) · [Board logic](https://github.com/avinir-nikolaev/lumen-relay/blob/main/Assets/Board.cs)
 
 A single 32-bit integer holds all 25 lights. Each move flips a tile and its neighbours. Repeat the move to undo it.
 
@@ -24,10 +24,10 @@ Install each package with Unity Package Manager. Every project includes C# tests
 
 | Project | Engineering question |
 | --- | --- |
-| [Checkpoint journal](https://github.com/megaaivantrack-commits/unity-save-system) | How do you recover the previous save after a write is interrupted? |
-| [Lease pool](https://github.com/megaaivantrack-commits/unity-object-pooling) | Can an old callback accidentally release an object that has been rented again? |
-| [Stack inventory](https://github.com/megaaivantrack-commits/unity-inventory-system) | How do you keep both inventories consistent when a transfer fails? |
-| [Signal graph](https://github.com/megaaivantrack-commits/unity-state-machine) | What happens when an observer requests another transition mid-dispatch? |
+| [Checkpoint journal](https://github.com/avinir-nikolaev/unity-save-system) | How do you recover the previous save after a write is interrupted? |
+| [Lease pool](https://github.com/avinir-nikolaev/unity-object-pooling) | Can an old callback accidentally release an object that has been rented again? |
+| [Stack inventory](https://github.com/avinir-nikolaev/unity-inventory-system) | How do you keep both inventories consistent when a transfer fails? |
+| [Signal graph](https://github.com/avinir-nikolaev/unity-state-machine) | What happens when an observer requests another transition mid-dispatch? |
 
 ## Selected shipped work
 
