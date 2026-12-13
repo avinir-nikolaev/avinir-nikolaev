@@ -7,6 +7,14 @@ I build gameplay systems for mobile and PC games. My work includes offline progr
 
 [Portfolio](https://avinir-nikolaev-unity.devotedfluke8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/avinir-nikolaev-4804b1261/) · **Open to remote work**
 
+## Switchyard · railway puzzle
+
+[![Switchyard · three trains on a single line](https://raw.githubusercontent.com/avinir-nikolaev/switchyard/main/board.svg)](https://avinir-nikolaev.github.io/switchyard/)
+
+**[Play in your browser](https://avinir-nikolaev.github.io/switchyard/)** · [C# rules and architecture](https://github.com/avinir-nikolaev/switchyard) · [Replay tests](https://github.com/avinir-nikolaev/switchyard/blob/main/test.cjs)
+
+A C# compiler maps all 210 train arrangements and 720 legal moves. The browser uses that map to show the shortest route from any position, even after a detour. Undo a move or replay the whole shift.
+
 ## Tidebound · two-player harbour
 
 **[Download for Windows](https://github.com/avinir-nikolaev/orchard-drift/releases/tag/tidebound-v1.0.0)** · [Gameplay and source](https://github.com/avinir-nikolaev/orchard-drift/tree/main/Tidebound) · [Raw timings](https://github.com/avinir-nikolaev/orchard-drift/blob/main/Tidebound/comparison.csv)
